@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.geometry.Insets?>
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.chatmultihilointerfaz.client.ChatController">
+
+    <!-- Contendor de Mensajes -->
+    <center>
+        <ListView fx:id="listaMensajes"/>
+    </center>
+
+
+    <!-- Boton de Enviar Mensaje -->
+    <bottom>
+        <HBox spacing="10">
+            <padding>
+                <Insets top="10" right="10" left="10" bottom="10"/>
+            </padding>
+            <TextField fx:id="campoMensaje"
+                       promptText="Escribe un mensaje..."
+                       HBox.hgrow="ALWAYS"/>
+            <Button text="Enviar"
+                    onAction="#enviarMensaje"/>
+            <Button fx:id="botonSalir" text="Salir"
+                    onAction="#salir"/>
+        </HBox>
+    </bottom>
+</BorderPane>
